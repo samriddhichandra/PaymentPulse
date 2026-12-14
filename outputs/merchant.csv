@@ -1,0 +1,39 @@
+merchant_id,merchant_category,txns,failed,failure_rate,gateway_error_share,z_score,flag
+M017,Utilities,272,74,27.21,90.5,5.69,ANOMALY
+M006,Fintech,173,13,7.51,0.0,0.47,OK
+M009,Food Delivery,133,10,7.52,0.0,0.47,OK
+M020,Utilities,109,8,7.34,0.0,0.42,OK
+M015,Groceries,406,29,7.14,3.4,0.37,OK
+M014,Groceries,444,31,6.98,22.6,0.33,OK
+M026,Gaming,72,5,6.94,0.0,0.32,OK
+M018,E-commerce,187,13,6.95,7.7,0.32,OK
+M002,Groceries,584,40,6.85,0.0,0.29,OK
+M023,Food Delivery,423,27,6.38,7.4,0.17,OK
+M027,Travel,110,7,6.36,28.6,0.16,OK
+M003,Gaming,159,10,6.29,0.0,0.14,OK
+M001,E-commerce,202,11,5.45,0.0,-0.08,OK
+M035,Fintech,349,19,5.44,5.3,-0.08,OK
+M005,Utilities,371,20,5.39,10.0,-0.1,OK
+M033,E-commerce,78,4,5.13,50.0,-0.16,OK
+M012,Fintech,136,7,5.15,0.0,-0.16,OK
+M031,Utilities,336,17,5.06,5.9,-0.18,OK
+M019,Groceries,201,10,4.98,10.0,-0.2,OK
+M030,Utilities,385,19,4.94,5.3,-0.21,OK
+M013,Groceries,283,14,4.95,0.0,-0.21,OK
+M037,Fintech,164,8,4.88,0.0,-0.23,OK
+M028,Groceries,289,14,4.84,0.0,-0.24,OK
+M025,Groceries,469,22,4.69,9.1,-0.28,OK
+M011,Utilities,85,4,4.71,0.0,-0.28,OK
+M016,Groceries,304,14,4.61,7.1,-0.3,OK
+M039,Food Delivery,65,3,4.62,0.0,-0.3,OK
+M010,E-commerce,418,19,4.55,10.5,-0.32,OK
+M024,Fintech,177,8,4.52,12.5,-0.33,OK
+M007,E-commerce,385,17,4.42,0.0,-0.35,OK
+M029,Utilities,152,6,3.95,16.7,-0.48,OK
+M036,E-commerce,387,15,3.88,20.0,-0.5,OK
+M040,Gaming,344,13,3.78,0.0,-0.52,OK
+M034,Utilities,178,6,3.37,0.0,-0.63,OK
+M032,Food Delivery,182,6,3.3,0.0,-0.65,OK
+M022,Travel,306,10,3.27,0.0,-0.66,OK
+M004,Utilities,374,11,2.94,0.0,-0.74,OK
+M008,Gaming,224,5,2.23,20.0,-0.93,OK

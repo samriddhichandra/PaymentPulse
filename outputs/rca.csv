@@ -1,0 +1,5 @@
+segment,txns,failed,timeouts,p95_ms,avg_amount,failure_rate,timeout_share_of_failures,lift_vs_baseline,excess_failures
+HDFC UPI | 18-21h,300,110,94,12547.0,1853.374366666667,36.67,85.5,8.71,97.0
+Other banks UPI | other hours,2897,122,19,861.0,1753.1461304798067,4.21,15.6,1.0,0.0
+HDFC UPI | other hours,811,32,3,864.0,1795.1755610357582,3.95,9.4,0.94,-2.0
+Other banks UPI | 18-21h,1112,40,10,853.0,1751.7495413669064,3.6,25.0,0.85,-7.0

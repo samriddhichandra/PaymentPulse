@@ -1,0 +1,6 @@
+failure_reason,count,failed_value,pct,cum_pct
+Timeout,162,320032.3,28.32,28.32
+Insufficient Funds,162,288877.82,28.32,56.64
+Gateway Error,99,159753.04,17.31,73.95
+Auth Declined,85,128421.1,14.86,88.81
+Bank Downtime,64,78927.48,11.19,100.0

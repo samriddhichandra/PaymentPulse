@@ -1,0 +1,153 @@
+{
+  "overall": {
+    "txns": 10000,
+    "success_rate": 94.28,
+    "failure_rate": 5.72,
+    "failed": 572,
+    "gmv": 17562251.08,
+    "failed_value": 976011.74,
+    "p50_ms": 612,
+    "p95_ms": 1738
+  },
+  "by_method_failure_rate": {
+    "Credit Card": 4.15,
+    "Debit Card": 5.33,
+    "NetBanking": 8.81,
+    "UPI": 5.94,
+    "Wallet": 4.28
+  },
+  "worst_bank_method": {
+    "issuing_bank": "SBI",
+    "payment_method": "NetBanking",
+    "txns": 187,
+    "failed": 28,
+    "success_rate": 85.03
+  },
+  "best_bank_method": {
+    "issuing_bank": "Paytm Wallet",
+    "payment_method": "Wallet",
+    "txns": 249,
+    "failed": 6,
+    "success_rate": 97.59
+  },
+  "pareto": [
+    {
+      "failure_reason": "Timeout",
+      "count": 162,
+      "failed_value": 320032.3,
+      "pct": 28.32,
+      "cum_pct": 28.32
+    },
+    {
+      "failure_reason": "Insufficient Funds",
+      "count": 162,
+      "failed_value": 288877.82,
+      "pct": 28.32,
+      "cum_pct": 56.64
+    },
+    {
+      "failure_reason": "Gateway Error",
+      "count": 99,
+      "failed_value": 159753.04,
+      "pct": 17.31,
+      "cum_pct": 73.95
+    },
+    {
+      "failure_reason": "Auth Declined",
+      "count": 85,
+      "failed_value": 128421.1,
+      "pct": 14.86,
+      "cum_pct": 88.81
+    },
+    {
+      "failure_reason": "Bank Downtime",
+      "count": 64,
+      "failed_value": 78927.48,
+      "pct": 11.19,
+      "cum_pct": 100.0
+    }
+  ],
+  "hdfc_upi_peak": {
+    "txns": 300,
+    "failed": 110,
+    "failure_rate": 36.67,
+    "timeout_share": 85.5,
+    "p95_ms": 12547.0,
+    "baseline_rate": 4.21,
+    "lift": 8.71,
+    "excess_failures": 97,
+    "excess_value": 175656.0,
+    "share_of_upi_failures": 36.2,
+    "off_peak_rate": 3.95,
+    "other_peak_rate": 3.6
+  },
+  "merchant": {
+    "id": "M017",
+    "txns": 272,
+    "failure_rate": 27.21,
+    "gateway_share": 90.5,
+    "z": 5.69,
+    "flag": "ANOMALY",
+    "peer_median_rate": 4.95,
+    "excess_failures": 61,
+    "n_anomalies": 1,
+    "gateway_errors_total": 99,
+    "gateway_errors_m017": 67
+  },
+  "weekend_card": {
+    "weekday_p50": 879,
+    "weekend_p50": 1330,
+    "weekday_p95": 1580,
+    "weekend_p95": 2383,
+    "p50_uplift_pct": 51.3,
+    "p95_uplift_pct": 50.8,
+    "w1_ratio": 1.29,
+    "w4_ratio": 1.69
+  },
+  "peak_hours_success": 91.32,
+  "offpeak_hours_success": 95.36,
+  "sql_validation": [
+    {
+      "check": "Overall success rate (Q1)",
+      "sql": 94.28,
+      "pandas": 94.28,
+      "pass": true
+    },
+    {
+      "check": "Daily rows (Q1)",
+      "sql": 30,
+      "pandas": 30,
+      "pass": true
+    },
+    {
+      "check": "Top failure reason count (Q4)",
+      "sql": 162,
+      "pandas": 162,
+      "pass": true
+    },
+    {
+      "check": "Top flagged merchant z-score (Q3)",
+      "sql": 5.69,
+      "pandas": 5.69,
+      "pass": true
+    },
+    {
+      "check": "HDFC UPI 18-21h failure rate (Q7)",
+      "sql": 36.67,
+      "pandas": 36.67,
+      "pass": true
+    },
+    {
+      "check": "HDFC UPI p95 latency, success (Q5)",
+      "sql": 943.0,
+      "pandas": 943.0,
+      "pass": true
+    },
+    {
+      "check": "Bank x method cells (Q2)",
+      "sql": 31,
+      "pandas": 31,
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+issuing_bank,payment_method,txns,failed,success_rate
+Amazon Pay,Wallet,245,12,95.1
+Axis,Credit Card,193,7,96.37
+Axis,Debit Card,271,11,95.94
+Axis,NetBanking,133,12,90.98
+Axis,UPI,726,25,96.56
+HDFC,Credit Card,307,11,96.42
+HDFC,Debit Card,397,12,96.98
+HDFC,NetBanking,212,16,92.45
+HDFC,UPI,1111,142,87.22
+ICICI,Credit Card,299,13,95.65
+ICICI,Debit Card,348,23,93.39
+ICICI,NetBanking,191,11,94.24
+ICICI,UPI,1077,42,96.1
+Kotak,Credit Card,135,4,97.04
+Kotak,Debit Card,199,13,93.47
+Kotak,NetBanking,87,5,94.25
+Kotak,UPI,498,18,96.39
+PNB,Credit Card,94,5,94.68
+PNB,Debit Card,118,11,90.68
+PNB,NetBanking,50,4,92.0
+PNB,UPI,270,11,95.93
+Paytm Wallet,Wallet,249,6,97.59
+PhonePe Wallet,Wallet,230,13,94.35
+SBI,Credit Card,278,15,94.6
+SBI,Debit Card,346,20,94.22
+SBI,NetBanking,187,28,85.03
+SBI,UPI,1026,51,95.03
+Yes Bank,Credit Card,117,4,96.58
+Yes Bank,Debit Card,123,6,95.12
+Yes Bank,NetBanking,71,6,91.55
+Yes Bank,UPI,412,15,96.36
